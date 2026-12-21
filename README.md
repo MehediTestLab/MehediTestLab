@@ -25,14 +25,13 @@
 ### <img src="https://api.iconify.design/lucide/pie-chart.svg?color=%237AA2F7" width="20" height="20" align="absmiddle" /> &nbsp;GitHub Analytics & Repo Overview
 
 <p align="center">
-  <img height="180" src="./assets/qa-stack.svg" alt="Core Automation Stack" />
-  <img height="180" src="./assets/qa-stats.svg" alt="QA Lab Stats" />
+  <img src="./assets/qa-stack.svg" width="495" alt="Core Automation Stack" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MehediTestLab&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+  <img src="./assets/qa-stats.svg" width="495" alt="QA Lab Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MehediTestLab&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity Graph" />
+  <img src="./assets/qa-streak.svg" width="495" alt="GitHub Contribution Streak" />
 </p>

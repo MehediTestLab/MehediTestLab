@@ -1,61 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="430" height="195" viewBox="0 0 430 195" role="img" aria-label="Core Automation Stack">
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="Core Automation Stack">
   <defs>
     <clipPath id="bar-clip">
-      <rect x="24" y="46" width="382" height="9" rx="4.5" ry="4.5"/>
+      <rect x="25" y="46" width="445" height="9" rx="4.5" ry="4.5"/>
     </clipPath>
   </defs>
 
   <!-- Tokyo Night Card Surface -->
-  <rect x="0.5" y="0.5" width="429" height="194" rx="4.5" fill="#1a1b27" stroke="#1a1b27"/>
+  <rect x="0.5" y="0.5" width="494" height="194" rx="4.5" fill="#1a1b27" stroke="#1a1b27"/>
 
   <!-- Card Title -->
-  <text x="24" y="32" fill="#70a5fd" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="17.5" font-weight="700">Core Automation Stack</text>
+  <text x="25" y="32" fill="#70a5fd" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="18" font-weight="700">Core Automation Stack</text>
 
   <!-- Multi-Color Stacked Progress Bar -->
   <g clip-path="url(#bar-clip)">
-    <rect x="24.0" y="46" width="134.3" height="9" fill="#70a5fd"/>
-    <rect x="157.7" y="46" width="77.0" height="9" fill="#38bdae"/>
-    <rect x="234.1" y="46" width="69.4" height="9" fill="#9ece6a"/>
-    <rect x="302.9" y="46" width="46.4" height="9" fill="#bf91f3"/>
-    <rect x="348.7" y="46" width="38.8" height="9" fill="#e0af68"/>
-    <rect x="386.9" y="46" width="19.7" height="9" fill="#f7768e"/>
+    <rect x="25.0" y="46" width="156.3" height="9" fill="#70a5fd"/>
+    <rect x="180.8" y="46" width="89.6" height="9" fill="#38bdae"/>
+    <rect x="269.8" y="46" width="80.7" height="9" fill="#9ece6a"/>
+    <rect x="349.9" y="46" width="54.0" height="9" fill="#bf91f3"/>
+    <rect x="403.2" y="46" width="45.1" height="9" fill="#e0af68"/>
+    <rect x="447.8" y="46" width="22.9" height="9" fill="#f7768e"/>
   </g>
 
   <!-- Stack Breakdown Rows -->
-  <g transform="translate(24, 75)">
+  <g transform="translate(25, 75)">
     <circle cx="5" cy="-4" r="4.2" fill="#70a5fd"/>
-    <text x="16" y="0" fill="#c0caf5" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" font-weight="700">Python</text>
-    <text x="142" y="0" fill="#7aa2f7" fill-opacity="0.82" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" font-weight="500">Pytest · Pandas · Crawl4AI</text>
-    <text x="382" y="0" text-anchor="end" fill="#38bdae" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" font-weight="700">35%</text>
+    <text x="16" y="0" fill="#c0caf5" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13" font-weight="700">Python</text>
+    <text x="165" y="0" fill="#7aa2f7" fill-opacity="0.82" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="500">Pytest · Pandas · Crawl4AI</text>
+    <text x="445" y="0" text-anchor="end" fill="#38bdae" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13" font-weight="700">35%</text>
   </g>
-  <g transform="translate(24, 96)">
+  <g transform="translate(25, 96)">
     <circle cx="5" cy="-4" r="4.2" fill="#38bdae"/>
-    <text x="16" y="0" fill="#c0caf5" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" font-weight="700">Playwright</text>
-    <text x="142" y="0" fill="#7aa2f7" fill-opacity="0.82" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" font-weight="500">UI &amp; REST API Runner</text>
-    <text x="382" y="0" text-anchor="end" fill="#38bdae" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" font-weight="700">20%</text>
+    <text x="16" y="0" fill="#c0caf5" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13" font-weight="700">Playwright</text>
+    <text x="165" y="0" fill="#7aa2f7" fill-opacity="0.82" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="500">UI &amp; REST API Runner</text>
+    <text x="445" y="0" text-anchor="end" fill="#38bdae" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13" font-weight="700">20%</text>
   </g>
-  <g transform="translate(24, 117)">
+  <g transform="translate(25, 117)">
     <circle cx="5" cy="-4" r="4.2" fill="#9ece6a"/>
-    <text x="16" y="0" fill="#c0caf5" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" font-weight="700">Selenium</text>
-    <text x="142" y="0" fill="#7aa2f7" fill-opacity="0.82" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" font-weight="500">WebDriver · Python</text>
-    <text x="382" y="0" text-anchor="end" fill="#38bdae" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" font-weight="700">18%</text>
+    <text x="16" y="0" fill="#c0caf5" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13" font-weight="700">Selenium</text>
+    <text x="165" y="0" fill="#7aa2f7" fill-opacity="0.82" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="500">WebDriver · Python</text>
+    <text x="445" y="0" text-anchor="end" fill="#38bdae" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13" font-weight="700">18%</text>
   </g>
-  <g transform="translate(24, 138)">
+  <g transform="translate(25, 138)">
     <circle cx="5" cy="-4" r="4.2" fill="#bf91f3"/>
-    <text x="16" y="0" fill="#c0caf5" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" font-weight="700">Robot Framework</text>
-    <text x="142" y="0" fill="#7aa2f7" fill-opacity="0.82" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" font-weight="500">SeleniumLibrary (.robot)</text>
-    <text x="382" y="0" text-anchor="end" fill="#38bdae" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" font-weight="700">12%</text>
+    <text x="16" y="0" fill="#c0caf5" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13" font-weight="700">Robot Framework</text>
+    <text x="165" y="0" fill="#7aa2f7" fill-opacity="0.82" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="500">SeleniumLibrary (.robot)</text>
+    <text x="445" y="0" text-anchor="end" fill="#38bdae" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13" font-weight="700">12%</text>
   </g>
-  <g transform="translate(24, 159)">
+  <g transform="translate(25, 159)">
     <circle cx="5" cy="-4" r="4.2" fill="#e0af68"/>
-    <text x="16" y="0" fill="#c0caf5" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" font-weight="700">JavaScript</text>
-    <text x="142" y="0" fill="#7aa2f7" fill-opacity="0.82" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" font-weight="500">Node.js Playwright</text>
-    <text x="382" y="0" text-anchor="end" fill="#38bdae" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" font-weight="700">10%</text>
+    <text x="16" y="0" fill="#c0caf5" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13" font-weight="700">JavaScript</text>
+    <text x="165" y="0" fill="#7aa2f7" fill-opacity="0.82" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="500">Node.js Playwright</text>
+    <text x="445" y="0" text-anchor="end" fill="#38bdae" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13" font-weight="700">10%</text>
   </g>
-  <g transform="translate(24, 180)">
+  <g transform="translate(25, 180)">
     <circle cx="5" cy="-4" r="4.2" fill="#f7768e"/>
-    <text x="16" y="0" fill="#c0caf5" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" font-weight="700">HTML / ECharts</text>
-    <text x="142" y="0" fill="#7aa2f7" fill-opacity="0.82" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" font-weight="500">Graphical Dashboards</text>
-    <text x="382" y="0" text-anchor="end" fill="#38bdae" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" font-weight="700">5%</text>
+    <text x="16" y="0" fill="#c0caf5" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13" font-weight="700">HTML / ECharts</text>
+    <text x="165" y="0" fill="#7aa2f7" fill-opacity="0.82" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12" font-weight="500">Graphical Dashboards</text>
+    <text x="445" y="0" text-anchor="end" fill="#38bdae" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13" font-weight="700">5%</text>
   </g>
 </svg>
