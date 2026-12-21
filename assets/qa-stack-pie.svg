@@ -1,17 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="195" viewBox="0 0 240 195" role="img" aria-label="Automation Stack Pie Chart">
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="210" viewBox="0 0 540 210" role="img" aria-label="Stack Breakdown Pie Chart">
   <!-- Card Surface -->
-  <rect x="0.5" y="0.5" width="239" height="194" rx="6" fill="#161B26" stroke="#263044"/>
+  <rect x="0.5" y="0.5" width="539" height="209" rx="6" fill="#161B26" stroke="#263044"/>
 
   <!-- Card Title -->
-  <text x="120" y="31" text-anchor="middle" fill="#38BDF8" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="16" font-weight="700">Stack Breakdown</text>
+  <text x="24" y="34" fill="#38BDF8" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="18" font-weight="700">Stack Breakdown</text>
 
-  <!-- Crisp Pie Chart -->
+  <!-- Crisp Large Pie Chart -->
   <g>
-    <path d="M 120.00 110.00 L 120.00 44.00 A 66.00 66.00 0 0 1 173.40 148.79 Z" fill="#60A5FA" stroke="#161B26" stroke-width="2"><title>Python: 35%</title></path>
-    <path d="M 120.00 110.00 L 173.40 148.79 A 66.00 66.00 0 0 1 99.60 172.77 Z" fill="#2DD4BF" stroke="#161B26" stroke-width="2"><title>Playwright: 20%</title></path>
-    <path d="M 120.00 110.00 L 99.60 172.77 A 66.00 66.00 0 0 1 54.52 118.27 Z" fill="#4ADE80" stroke="#161B26" stroke-width="2"><title>Selenium: 18%</title></path>
-    <path d="M 120.00 110.00 L 54.52 118.27 A 66.00 66.00 0 0 1 66.60 71.21 Z" fill="#C084FC" stroke="#161B26" stroke-width="2"><title>Robot Framework: 12%</title></path>
-    <path d="M 120.00 110.00 L 66.60 71.21 A 66.00 66.00 0 0 1 99.60 47.23 Z" fill="#FBBF24" stroke="#161B26" stroke-width="2"><title>JavaScript: 10%</title></path>
-    <path d="M 120.00 110.00 L 99.60 47.23 A 66.00 66.00 0 0 1 120.00 44.00 Z" fill="#FB7185" stroke="#161B26" stroke-width="2"><title>HTML / ECharts: 5%</title></path>
+    <path d="M 136.00 122.00 L 136.00 56.00 A 66.00 66.00 0 0 1 189.40 160.79 Z" fill="#60A5FA" stroke="#161B26" stroke-width="2.2"><title>Python: 35%</title></path>
+    <path d="M 136.00 122.00 L 189.40 160.79 A 66.00 66.00 0 0 1 115.60 184.77 Z" fill="#2DD4BF" stroke="#161B26" stroke-width="2.2"><title>Playwright: 20%</title></path>
+    <path d="M 136.00 122.00 L 115.60 184.77 A 66.00 66.00 0 0 1 70.52 130.27 Z" fill="#4ADE80" stroke="#161B26" stroke-width="2.2"><title>Selenium: 18%</title></path>
+    <path d="M 136.00 122.00 L 70.52 130.27 A 66.00 66.00 0 0 1 82.60 83.21 Z" fill="#C084FC" stroke="#161B26" stroke-width="2.2"><title>Robot Framework: 12%</title></path>
+    <path d="M 136.00 122.00 L 82.60 83.21 A 66.00 66.00 0 0 1 115.60 59.23 Z" fill="#FBBF24" stroke="#161B26" stroke-width="2.2"><title>JavaScript: 10%</title></path>
+    <path d="M 136.00 122.00 L 115.60 59.23 A 66.00 66.00 0 0 1 136.00 56.00 Z" fill="#FB7185" stroke="#161B26" stroke-width="2.2"><title>HTML / ECharts: 5%</title></path>
+  </g>
+
+  <!-- Subtle Section Divider -->
+  <line x1="258" y1="26" x2="258" y2="184" stroke="#263044" stroke-width="1"/>
+
+  <!-- Legend Header -->
+  <text x="284" y="36" fill="#94A3B8" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" font-weight="600">Share by Tool</text>
+
+  <!-- Color Legend Rows -->
+  <g transform="translate(284, 66)">
+    <rect x="0" y="-10" width="11" height="11" rx="3" fill="#60A5FA"/>
+    <text x="20" y="0" fill="#F1F5F9" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="600">Python</text>
+    <text x="232" y="0" text-anchor="end" fill="#60A5FA" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="700">35%</text>
+  </g>
+  <g transform="translate(284, 90)">
+    <rect x="0" y="-10" width="11" height="11" rx="3" fill="#2DD4BF"/>
+    <text x="20" y="0" fill="#F1F5F9" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="600">Playwright</text>
+    <text x="232" y="0" text-anchor="end" fill="#2DD4BF" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="700">20%</text>
+  </g>
+  <g transform="translate(284, 114)">
+    <rect x="0" y="-10" width="11" height="11" rx="3" fill="#4ADE80"/>
+    <text x="20" y="0" fill="#F1F5F9" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="600">Selenium</text>
+    <text x="232" y="0" text-anchor="end" fill="#4ADE80" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="700">18%</text>
+  </g>
+  <g transform="translate(284, 138)">
+    <rect x="0" y="-10" width="11" height="11" rx="3" fill="#C084FC"/>
+    <text x="20" y="0" fill="#F1F5F9" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="600">Robot Framework</text>
+    <text x="232" y="0" text-anchor="end" fill="#C084FC" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="700">12%</text>
+  </g>
+  <g transform="translate(284, 162)">
+    <rect x="0" y="-10" width="11" height="11" rx="3" fill="#FBBF24"/>
+    <text x="20" y="0" fill="#F1F5F9" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="600">JavaScript</text>
+    <text x="232" y="0" text-anchor="end" fill="#FBBF24" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="700">10%</text>
+  </g>
+  <g transform="translate(284, 186)">
+    <rect x="0" y="-10" width="11" height="11" rx="3" fill="#FB7185"/>
+    <text x="20" y="0" fill="#F1F5F9" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="600">HTML / ECharts</text>
+    <text x="232" y="0" text-anchor="end" fill="#FB7185" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="700">5%</text>
   </g>
 </svg>

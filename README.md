@@ -25,13 +25,13 @@
 ### <img src="https://api.iconify.design/lucide/pie-chart.svg?color=%237AA2F7" width="20" height="20" align="absmiddle" /> &nbsp;GitHub Analytics & Repo Overview
 
 <p align="center">
-  <img src="./assets/qa-stack.svg?v=3" width="600" alt="Core Automation Stack" />
+  <img src="./assets/qa-stack-pie.svg?v=5" width="600" alt="Stack Breakdown Pie Chart" />
 </p>
 
 <p align="center">
-  <img src="./assets/qa-stats.svg?v=3" width="600" alt="QA Lab Stats" />
+  <img src="./assets/qa-stats.svg?v=6" width="600" alt="QA Lab Stats and Tools & Runners" />
 </p>
 
 <p align="center">
-  <img src="./assets/qa-stats-row.svg?v=3" width="600" alt="GitHub Contributions and Streak Stats" />
+  <img src="./assets/qa-stats-row.svg?v=5" width="600" alt="GitHub Contributions and Streak Stats" />
 </p>
