@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-  <picture><img src="./assets/qa-stats.svg?v=6" width="600" alt="QA Lab Stats and Tools & Runners" /></picture>
+  <a href="https://github.com/MehediTestLab?tab=repositories"><img src="./assets/qa-stats.svg?v=6" width="600" alt="QA Lab Stats and Tools & Runners" /></a>
 </p>
 
 <p align="center">
