@@ -25,7 +25,7 @@
 ### <img src="https://api.iconify.design/lucide/pie-chart.svg?color=%237AA2F7" width="20" height="20" align="absmiddle" /> &nbsp;GitHub Analytics & Repo Overview
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MehediTestLab&layout=pie&theme=tokyonight&hide_border=true" alt="Top Languages Pie Chart" />
+  <img height="180" src="./assets/qa-stack.svg" alt="Core Automation Stack" />
   <img height="180" src="./assets/qa-stats.svg" alt="QA Lab Stats" />
 </p>
 
