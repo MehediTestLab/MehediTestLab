@@ -39,11 +39,7 @@
 ### <picture><img src="https://api.iconify.design/lucide/pie-chart.svg?color=%237AA2F7" width="20" height="20" align="absmiddle" /></picture> &nbsp;GitHub Analytics & Repo Overview
 
 <p align="center">
-  <a href="https://github.com/MehediTestLab?tab=repositories"><img src="./assets/qa-stack-pie.svg?v=5" width="600" alt="Stack Breakdown Pie Chart" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/MehediTestLab?tab=repositories"><img src="./assets/qa-stats.svg?v=7" width="600" alt="QA Lab Stats and Tools & Runners" /></a>
+  <a href="https://github.com/MehediTestLab?tab=repositories"><img src="./assets/qa-stats.svg?v=9" width="600" alt="QA Lab Stats and Stack Breakdown" /></a>
 </p>
 
 <p align="center">
