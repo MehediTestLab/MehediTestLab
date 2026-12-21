@@ -26,6 +26,8 @@
 
 <p align="center">
   <img src="./assets/qa-stack.svg" width="495" alt="Core Automation Stack" />
+  &nbsp;&nbsp;
+  <img src="./assets/qa-stack-pie.svg" width="240" alt="Stack Breakdown Pie Chart" />
 </p>
 
 <p align="center">

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="195" viewBox="0 0 240 195" role="img" aria-label="Automation Stack Pie Chart">
+  <!-- Tokyo Night Card Surface -->
+  <rect x="0.5" y="0.5" width="239" height="194" rx="4.5" fill="#1a1b27" stroke="#1a1b27"/>
+
+  <!-- Card Title -->
+  <text x="120" y="30" text-anchor="middle" fill="#70a5fd" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="16" font-weight="700">Stack Breakdown</text>
+
+  <!-- Crisp Pie Chart -->
+  <g>
+    <path d="M 120.00 110.00 L 120.00 44.00 A 66.00 66.00 0 0 1 173.40 148.79 Z" fill="#70a5fd" stroke="#1a1b27" stroke-width="2"><title>Python: 35%</title></path>
+    <path d="M 120.00 110.00 L 173.40 148.79 A 66.00 66.00 0 0 1 99.60 172.77 Z" fill="#38bdae" stroke="#1a1b27" stroke-width="2"><title>Playwright: 20%</title></path>
+    <path d="M 120.00 110.00 L 99.60 172.77 A 66.00 66.00 0 0 1 54.52 118.27 Z" fill="#9ece6a" stroke="#1a1b27" stroke-width="2"><title>Selenium: 18%</title></path>
+    <path d="M 120.00 110.00 L 54.52 118.27 A 66.00 66.00 0 0 1 66.60 71.21 Z" fill="#bf91f3" stroke="#1a1b27" stroke-width="2"><title>Robot Framework: 12%</title></path>
+    <path d="M 120.00 110.00 L 66.60 71.21 A 66.00 66.00 0 0 1 99.60 47.23 Z" fill="#e0af68" stroke="#1a1b27" stroke-width="2"><title>JavaScript: 10%</title></path>
+    <path d="M 120.00 110.00 L 99.60 47.23 A 66.00 66.00 0 0 1 120.00 44.00 Z" fill="#f7768e" stroke="#1a1b27" stroke-width="2"><title>HTML / ECharts: 5%</title></path>
+  </g>
+</svg>
