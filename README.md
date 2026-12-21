@@ -26,6 +26,16 @@
 
 ---
 
+### <picture><img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%237AA2F7" width="20" height="20" align="absmiddle" /></picture> &nbsp;Featured QA & Data Testing Projects
+
+| Project | Focus & Stack | Highlights |
+| :--- | :--- | :--- |
+| [**SQL-Testing-Project**](https://github.com/MehediTestLab/SQL-Testing-Project) | Serverless SQL & Unstructured Data QA (`DuckDB`, `Python`, `pandas`, `pytest`, `GitHub Actions`) | 27 automated SQL, RE2 regex & BM25 full-text tests across 1.55M structured records & 10k CFPB narratives; 1,083 anomalies audited in a sanitized ECharts HTML report |
+| [**API-Project**](https://github.com/MehediTestLab/API-Project) | REST API & Data Validation (`Pytest`, `Playwright`, `Crawl4AI`) | Automated REST API CRUD/auth test suites for Restful-Booker & JSONPlaceholder with graphical HTML reports |
+| [**UI-Automation-Project**](https://github.com/MehediTestLab/UI-Automation-Project) | Cross-Browser UI Automation (`Playwright`, `Selenium`, `Robot Framework`) | Automated UI regression suites for SauceDemo & The Internet with offline graphical HTML reports |
+
+---
+
 ### <picture><img src="https://api.iconify.design/lucide/pie-chart.svg?color=%237AA2F7" width="20" height="20" align="absmiddle" /></picture> &nbsp;GitHub Analytics & Repo Overview
 
 <p align="center">
