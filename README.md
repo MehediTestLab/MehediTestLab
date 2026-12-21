@@ -26,7 +26,7 @@
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MehediTestLab&layout=pie&theme=tokyonight&hide_border=true" alt="Top Languages Pie Chart" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=MehediTestLab&show_icons=true&theme=tokyonight&hide_border=true" alt="MehediTestLab GitHub Stats" />
+  <img height="180" src="./assets/qa-stats.svg" alt="QA Lab Stats" />
 </p>
 
 <p align="center">
