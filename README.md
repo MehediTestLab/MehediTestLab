@@ -25,19 +25,13 @@
 ### <img src="https://api.iconify.design/lucide/pie-chart.svg?color=%237AA2F7" width="20" height="20" align="absmiddle" /> &nbsp;GitHub Analytics & Repo Overview
 
 <p align="center">
-  <img src="./assets/qa-stack.svg?v=2" width="495" alt="Core Automation Stack" />
-  &nbsp;&nbsp;
-  <img src="./assets/qa-stack-pie.svg?v=2" width="240" alt="Stack Breakdown Pie Chart" />
+  <img src="./assets/qa-stack.svg?v=3" width="600" alt="Core Automation Stack" />
 </p>
 
 <p align="center">
-  <img src="./assets/qa-stats.svg?v=2" width="495" alt="QA Lab Stats" />
+  <img src="./assets/qa-stats.svg?v=3" width="600" alt="QA Lab Stats" />
 </p>
 
 <p align="center">
-  <img src="./assets/qa-stat-contributions.svg?v=2" width="162" alt="Total Contributions" />
-  &nbsp;&nbsp;
-  <img src="./assets/qa-stat-current-streak.svg?v=2" width="162" alt="Current Streak" />
-  &nbsp;&nbsp;
-  <img src="./assets/qa-stat-longest-streak.svg?v=2" width="162" alt="Longest Streak" />
+  <img src="./assets/qa-stats-row.svg?v=3" width="600" alt="GitHub Contributions and Streak Stats" />
 </p>
