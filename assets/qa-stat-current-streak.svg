@@ -13,7 +13,7 @@
     <circle cx="0" cy="0" r="27" fill="none" stroke="url(#mini-ring)" stroke-width="3.6"/>
     <circle cx="0" cy="-27" r="8.5" fill="#1a1b27"/>
     <path d="M0 -34.5c.6 2.3 3.4 3.8 3.4 6.7a3.4 3.4 0 1 1-6.8 0c0-1.4.7-2.6 1.6-3.5-.1 1.1.4 1.8.9 1.8.7 0 1.1-.8.9-2-.1-.9-.2-1.9 0-3z" fill="#70a5fd"/>
-    <text x="0" y="9" text-anchor="middle" fill="#bf91f3" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="25" font-weight="800">3</text>
+    <text x="0" y="9" text-anchor="middle" fill="#bf91f3" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="25" font-weight="800">1</text>
   </g>
   <text x="81" y="103" text-anchor="middle" fill="#bf91f3" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" font-weight="700">Current Streak</text>
 </svg>
