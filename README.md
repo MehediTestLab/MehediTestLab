@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/header.svg?v=1" width="100%" alt="MEHEDI A — QA & Data Test Analyst — Eligible for Security Clearance" />
+</p>
+
 ### <img src="https://api.iconify.design/lucide/file-text.svg?color=%237AA2F7" width="20" height="20" align="absmiddle" /> &nbsp;Professional Summary
 
 <p align="center">

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="158" viewBox="0 0 640 158" role="img" aria-label="MEHEDI A - QA and Data Test Analyst - Eligible for Security Clearance">
+  <defs>
+    <linearGradient id="hero-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F2030"/>
+      <stop offset="50%" stop-color="#161B26"/>
+      <stop offset="100%" stop-color="#132536"/>
+    </linearGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card Surface -->
+  <rect x="0.5" y="0.5" width="639" height="157" rx="10" fill="url(#hero-bg)" stroke="#263044"/>
+
+  <!-- Top Accent Bar -->
+  <rect x="210" y="0.5" width="220" height="3" rx="1.5" fill="url(#accent-line)"/>
+
+  <!-- Name -->
+  <text x="320" y="58" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="35" font-weight="800" letter-spacing="4">MEHEDI A</text>
+
+  <!-- Role Title -->
+  <text x="320" y="89" text-anchor="middle" fill="#38BDF8" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="18.5" font-weight="600" letter-spacing="0.5">QA &amp; Data Test Analyst</text>
+
+  <!-- Security Clearance Pill Badge -->
+  <g transform="translate(186, 107)">
+    <rect x="0" y="0" width="268" height="29" rx="14.5" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
+    <!-- Shield Check Icon -->
+    <g transform="translate(18, 6.5)" fill="none" stroke="#34D399" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7.5 1L2 3.4v4.1c0 3.5 2.35 6.65 5.5 7.5 3.15-.85 5.5-4 5.5-7.5V3.4L7.5 1z"/>
+      <path d="M5 8l1.8 1.8 3.4-3.6"/>
+    </g>
+    <text x="41" y="19.2" fill="#34D399" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="700">Eligible for Security Clearance</text>
+  </g>
+</svg>
