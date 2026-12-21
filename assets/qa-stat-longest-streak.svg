@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="162" height="122" viewBox="0 0 162 122" role="img" aria-label="Longest Streak">
+  <rect x="0.5" y="0.5" width="161" height="121" rx="6" fill="#1a1b27" stroke="#24283b"/>
+  <!-- Top accent bar -->
+  <rect x="46" y="0.5" width="70" height="2.5" rx="1.25" fill="#38bdae"/>
+  <!-- Trophy Icon -->
+  <g transform="translate(72, 17)" stroke="#38bdae" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 3h8v5a4 4 0 0 1-8 0V3z"/>
+    <path d="M5 5H3a2 2 0 0 0 2 3M13 5h2a2 2 0 0 1-2 3"/>
+    <line x1="9" y1="12" x2="9" y2="15"/>
+    <line x1="6" y1="15" x2="12" y2="15"/>
+  </g>
+  <text x="81" y="72" text-anchor="middle" fill="#38bdae" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="30" font-weight="800">3</text>
+  <text x="81" y="101" text-anchor="middle" fill="#c0caf5" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" font-weight="600">Longest Streak</text>
+</svg>

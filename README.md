@@ -35,5 +35,9 @@
 </p>
 
 <p align="center">
-  <img src="./assets/qa-streak.svg" width="495" alt="GitHub Contribution Streak" />
+  <img src="./assets/qa-stat-contributions.svg" width="162" alt="Total Contributions" />
+  &nbsp;&nbsp;
+  <img src="./assets/qa-stat-current-streak.svg" width="162" alt="Current Streak" />
+  &nbsp;&nbsp;
+  <img src="./assets/qa-stat-longest-streak.svg" width="162" alt="Longest Streak" />
 </p>

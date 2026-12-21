@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="162" height="122" viewBox="0 0 162 122" role="img" aria-label="Total Contributions">
+  <rect x="0.5" y="0.5" width="161" height="121" rx="6" fill="#1a1b27" stroke="#24283b"/>
+  <!-- Top accent bar -->
+  <rect x="46" y="0.5" width="70" height="2.5" rx="1.25" fill="#70a5fd"/>
+  <!-- Commit / Activity Icon -->
+  <g transform="translate(72, 18)" stroke="#70a5fd" stroke-width="1.7" fill="none" stroke-linecap="round">
+    <circle cx="9" cy="9" r="3.5"/>
+    <line x1="1" y1="9" x2="5.5" y2="9"/>
+    <line x1="12.5" y1="9" x2="17" y2="9"/>
+  </g>
+  <text x="81" y="72" text-anchor="middle" fill="#70a5fd" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="30" font-weight="800">14</text>
+  <text x="81" y="101" text-anchor="middle" fill="#c0caf5" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" font-weight="600">Total Contributions</text>
+</svg>

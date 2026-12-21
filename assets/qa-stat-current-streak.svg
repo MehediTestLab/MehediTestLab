@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="162" height="122" viewBox="0 0 162 122" role="img" aria-label="Current Streak">
+  <defs>
+    <linearGradient id="mini-ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#70a5fd"/>
+      <stop offset="100%" stop-color="#bf91f3"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="161" height="121" rx="6" fill="#1a1b27" stroke="#24283b"/>
+  <!-- Top accent bar -->
+  <rect x="46" y="0.5" width="70" height="2.5" rx="1.25" fill="#bf91f3"/>
+  <!-- Compact Glowing Streak Ring + Flame -->
+  <g transform="translate(81, 51)">
+    <circle cx="0" cy="0" r="27" fill="none" stroke="url(#mini-ring)" stroke-width="3.6"/>
+    <circle cx="0" cy="-27" r="8.5" fill="#1a1b27"/>
+    <path d="M0 -34.5c.6 2.3 3.4 3.8 3.4 6.7a3.4 3.4 0 1 1-6.8 0c0-1.4.7-2.6 1.6-3.5-.1 1.1.4 1.8.9 1.8.7 0 1.1-.8.9-2-.1-.9-.2-1.9 0-3z" fill="#70a5fd"/>
+    <text x="0" y="9" text-anchor="middle" fill="#bf91f3" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="25" font-weight="800">3</text>
+  </g>
+  <text x="81" y="103" text-anchor="middle" fill="#bf91f3" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" font-weight="700">Current Streak</text>
+</svg>
