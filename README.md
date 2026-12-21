@@ -14,10 +14,10 @@
 
 ---
 
-### <img src="https://api.iconify.design/lucide/cpu.svg?color=%237AA2F7" width="20" height="20" align="absmiddle" /> &nbsp;Technical Skills
+### <img src="https://api.iconify.design/lucide/cpu.svg?color=%237AA2F7" width="20" height="20" align="absmiddle" /> &nbsp;Core Competencies & Technical Skills
 
 <p align="center">
-  <img src="./assets/profile-skills.svg" width="100%" alt="Technical Skills" />
+  <img src="./assets/profile-skills.svg" width="100%" alt="Core Competencies and Technical Skills" />
 </p>
 
 ---
