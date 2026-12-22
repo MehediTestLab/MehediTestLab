@@ -31,8 +31,8 @@
 | Project | Focus & Stack | Highlights |
 | :--- | :--- | :--- |
 | [**SQL-Testing-Project**](https://github.com/MehediTestLab/SQL-Testing-Project) | Serverless SQL & Unstructured Data QA (`DuckDB`, `Python`, `pandas`, `pytest`, `GitHub Actions`) | 27 automated SQL, RE2 regex & BM25 full-text tests across 1.55M structured records & 10k CFPB narratives; 1,083 anomalies audited in a sanitized ECharts HTML report |
-| [**API-Project**](https://github.com/MehediTestLab/API-Project) | REST API & Data Validation (`Pytest`, `Playwright`, `Crawl4AI`) | 12 automated positive & negative REST API tests (CRUD, 403 auth rejection, 404 handling) for Restful-Booker & JSONPlaceholder with graphical HTML reports |
-| [**UI-Automation-Project**](https://github.com/MehediTestLab/UI-Automation-Project) | Cross-Browser UI Automation (`Playwright`, `Selenium`, `Robot Framework`) | Automated UI regression suites for SauceDemo & The Internet with offline graphical HTML reports |
+| [**API-Project**](https://github.com/MehediTestLab/API-Project) | REST API & Data Validation (`Pytest`, `Playwright`, `Crawl4AI`) | 16 automated REST API tests (Auth token CRUD chain, PATCH schema contract, 403/404 negative checks) across Pytest & Playwright with Executive Dark HTML reports |
+| [**UI-Automation-Project**](https://github.com/MehediTestLab/UI-Automation-Project) | Cross-Browser UI & Accessibility (`Playwright`, `Selenium`, `Robot Framework`, `axe-core`) | 22 POM-architected UI tests covering multi-item E2E checkout math, negative security checks & Section 508 / WCAG 2.1 AA accessibility audits in Executive Dark HTML reports |
 | [**Performance-Testing-Project**](https://github.com/MehediTestLab/Performance-Testing-Project) | Side-by-Side Load & Performance Testing (`Grafana k6`, `Apache JMeter`, `Python`) | Controlled 5-VU benchmark (234 requests, 0% errors, 100% SLA pass) comparing Go vs JVM footprint (`57 MB` vs `171.7 MB` peak RAM) in an Executive Dark ECharts HTML report |
 
 ---
@@ -40,7 +40,7 @@
 ### <picture><img src="https://api.iconify.design/lucide/pie-chart.svg?color=%237AA2F7" width="20" height="20" align="absmiddle" /></picture> &nbsp;GitHub Analytics & Repo Overview
 
 <p align="center">
-  <a href="https://github.com/MehediTestLab?tab=repositories"><img src="./assets/qa-stats.svg?v=11" width="600" alt="QA Lab Stats and Stack Breakdown" /></a>
+  <a href="https://github.com/MehediTestLab?tab=repositories"><img src="./assets/qa-stats.svg?v=12" width="600" alt="QA Lab Stats and Stack Breakdown" /></a>
 </p>
 
 <p align="center">
