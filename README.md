@@ -55,15 +55,3 @@
 `Grafana k6` `Apache JMeter` `Python`
 
 Controlled 5-VU benchmark (234 requests, 0% errors, 100% SLA pass) comparing Go vs JVM footprint (`57 MB` vs `171.7 MB` peak RAM) in an Executive ECharts HTML report.
-
----
-
-### <picture><img src="https://api.iconify.design/lucide/pie-chart.svg?color=%237AA2F7" width="20" height="20" align="absmiddle" /></picture> &nbsp;GitHub Analytics & Repo Overview
-
-<p align="center">
-  <a href="https://github.com/MehediTestLab?tab=repositories"><img src="./assets/qa-stats.svg?v=12" width="600" alt="QA Lab Stats and Stack Breakdown" /></a>
-</p>
-
-<p align="center">
-  <picture><img src="./assets/qa-stats-row.svg?v=5" width="600" alt="GitHub Contributions and Streak Stats" /></picture>
-</p>
