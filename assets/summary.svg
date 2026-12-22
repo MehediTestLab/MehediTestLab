@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="292" viewBox="0 0 1100 292" role="img" aria-label="Summary.js">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="317" viewBox="0 0 1100 317" role="img" aria-label="Summary.js">
   <defs>
     <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0F2B38"/>
@@ -8,15 +8,15 @@
       <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#020617" flood-opacity="0.45"/>
     </filter>
     <clipPath id="win-clip">
-      <rect x="24" y="24" width="1052" height="244" rx="10" ry="10"/>
+      <rect x="24" y="24" width="1052" height="269" rx="10" ry="10"/>
     </clipPath>
   </defs>
 
   <!-- Outer Backdrop -->
-  <rect x="0" y="0" width="1100" height="292" rx="14" ry="14" fill="url(#bg-grad)"/>
+  <rect x="0" y="0" width="1100" height="317" rx="14" ry="14" fill="url(#bg-grad)"/>
 
   <!-- Inner Editor Window with Shadow -->
-  <rect x="24" y="24" width="1052" height="244" rx="10" ry="10" fill="#0D131F" filter="url(#win-shadow)"/>
+  <rect x="24" y="24" width="1052" height="269" rx="10" ry="10" fill="#0D131F" filter="url(#win-shadow)"/>
 
   <!-- Clipped Window Interior -->
   <g clip-path="url(#win-clip)">
@@ -57,13 +57,14 @@
     <!-- Code Lines -->
     <text x="64" y="108" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Consolas', monospace" font-size="15">1</text>
     <text x="84" y="108" xml:space="preserve" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Consolas', monospace" font-size="15" letter-spacing="0.45px"><tspan fill="#F5B971">&quot;Detail-oriented QA &amp; Data Test Analyst with hands-on experience in manual functional testing,</tspan></text>
-    <text x="84" y="133" xml:space="preserve" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Consolas', monospace" font-size="15" letter-spacing="0.45px"><tspan fill="#F5B971">cross-browser UI and REST API automation, load testing, and automated data extraction and validation</tspan></text>
-    <text x="84" y="158" xml:space="preserve" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Consolas', monospace" font-size="15" letter-spacing="0.45px"><tspan fill="#F5B971">across Agile-Scrum workflows. Proficient in Jira, Zephyr, Playwright Test Runner, GitHub Actions,</tspan></text>
-    <text x="84" y="183" xml:space="preserve" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Consolas', monospace" font-size="15" letter-spacing="0.45px"><tspan fill="#F5B971">OpenText LoadRunner, Python (pandas), IBM Docling (OCR), Crawl4AI, and interactive HTML reporting</tspan></text>
-    <text x="84" y="208" xml:space="preserve" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Consolas', monospace" font-size="15" letter-spacing="0.45px"><tspan fill="#F5B971">(Apache ECharts), alongside AI-assisted testing workflows and Microsoft 365. Holds ASTQB Certified</tspan></text>
-    <text x="84" y="233" xml:space="preserve" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Consolas', monospace" font-size="15" letter-spacing="0.45px"><tspan fill="#F5B971">Tester, Microsoft Azure Fundamentals (AZ-900), and Professional Scrum Master (PSM) certifications.&quot;</tspan></text>
+    <text x="84" y="133" xml:space="preserve" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Consolas', monospace" font-size="15" letter-spacing="0.45px"><tspan fill="#F5B971">cross-browser UI and REST API automation, load and performance testing, and automated data extraction</tspan></text>
+    <text x="84" y="158" xml:space="preserve" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Consolas', monospace" font-size="15" letter-spacing="0.45px"><tspan fill="#F5B971">and validation across Agile-Scrum workflows. Proficient in Jira, Zephyr, Playwright Test Runner,</tspan></text>
+    <text x="84" y="183" xml:space="preserve" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Consolas', monospace" font-size="15" letter-spacing="0.45px"><tspan fill="#F5B971">GitHub Actions, Grafana k6, Apache JMeter, DuckDB, Python (pandas), IBM Docling (OCR), Crawl4AI, and</tspan></text>
+    <text x="84" y="208" xml:space="preserve" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Consolas', monospace" font-size="15" letter-spacing="0.45px"><tspan fill="#F5B971">interactive HTML reporting (Apache ECharts), alongside AI-assisted testing workflows and Microsoft</tspan></text>
+    <text x="84" y="233" xml:space="preserve" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Consolas', monospace" font-size="15" letter-spacing="0.45px"><tspan fill="#F5B971">365. Holds ASTQB Certified Tester, Microsoft Azure Fundamentals (AZ-900), and Professional Scrum</tspan></text>
+    <text x="84" y="258" xml:space="preserve" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Consolas', monospace" font-size="15" letter-spacing="0.45px"><tspan fill="#F5B971">Master (PSM) certifications.&quot;</tspan></text>
   </g>
 
   <!-- Crisp Outer Border on Inner Window -->
-  <rect x="24" y="24" width="1052" height="244" rx="10" ry="10" fill="none" stroke="#1E293B" stroke-width="1"/>
+  <rect x="24" y="24" width="1052" height="269" rx="10" ry="10" fill="none" stroke="#1E293B" stroke-width="1"/>
 </svg>
