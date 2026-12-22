@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="398" height="148" viewBox="0 0 398 148" role="img" aria-label="Performance-Testing-Project — Side-by-side load &amp; performance benchmark comparing Grafana k6 (Go) vs Apache JMeter (JVM) latency, throughput &amp; RAM footprint.">
+<svg xmlns="http://www.w3.org/2000/svg" width="398" height="148" viewBox="0 0 398 148" role="img" aria-label="Performance-Testing-Project — 4-suite performance engineering portfolio: k6 vs JMeter 100-VU benchmark, Stress, Soak, 15x Spike, Open-Model Breakpoint &amp; Fault Gate.">
   <rect x="2.5" y="3.5" width="393" height="141" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
 
   <!-- Title -->
@@ -9,9 +9,9 @@
   <text x="351.0" y="30.7" text-anchor="middle" fill="#8D96A0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Public</text>
 
   <!-- Description -->
-  <text x="18" y="59.0" fill="#8D96A0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">Side-by-side load &amp; performance benchmark</text>
-  <text x="18" y="77.5" fill="#8D96A0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">comparing Grafana k6 (Go) vs Apache JMeter (JVM)</text>
-  <text x="18" y="96.0" fill="#8D96A0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">latency, throughput &amp; RAM footprint.</text>
+  <text x="18" y="59.0" fill="#8D96A0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">4-suite performance engineering portfolio: k6 vs</text>
+  <text x="18" y="77.5" fill="#8D96A0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">JMeter 100-VU benchmark, Stress, Soak, 15x Spike,</text>
+  <text x="18" y="96.0" fill="#8D96A0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">Open-Model Breakpoint &amp; Fault Gate.</text>
 
   <!-- Bottom Language / Stack Dot -->
   <circle cx="23.5" cy="123.5" r="5.5" fill="#E34C26"/>
