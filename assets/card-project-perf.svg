@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="398" height="148" viewBox="0 0 398 148" role="img" aria-label="Performance-Testing-Project — Controlled 5-VU benchmark (234 requests, 0% errors, 100% SLA pass) comparing Go vs JVM footprint (57 MB vs 171.7 MB peak RAM).">
+  <rect x="2.5" y="3.5" width="393" height="141" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+
+  <!-- Title -->
+  <text x="18" y="32" fill="#4493F8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600">Performance-Testing-Project</text>
+
+  <!-- Pill Badge -->
+  <rect x="322" y="17" width="58" height="20" rx="10" fill="none" fill-opacity="0" stroke="#30363D" stroke-width="1"/>
+  <text x="351.0" y="30.7" text-anchor="middle" fill="#8D96A0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Public</text>
+
+  <!-- Description -->
+  <text x="18" y="59.0" fill="#8D96A0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">Controlled 5-VU benchmark (234 requests, 0%</text>
+  <text x="18" y="77.5" fill="#8D96A0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">errors, 100% SLA pass) comparing Go vs JVM</text>
+  <text x="18" y="96.0" fill="#8D96A0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">footprint (57 MB vs 171.7 MB peak RAM).</text>
+
+  <!-- Bottom Language / Stack Dot -->
+  <circle cx="23.5" cy="123.5" r="5.5" fill="#E34C26"/>
+  <text x="35" y="127" fill="#8D96A0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Grafana k6 · Apache JMeter · Python</text>
+</svg>
