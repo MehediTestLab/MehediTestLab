@@ -55,3 +55,25 @@
 `Grafana k6` `Apache JMeter` `Python`
 
 Controlled 5-VU benchmark (234 requests, 0% errors, 100% SLA pass) comparing Go vs JVM footprint (`57 MB` vs `171.7 MB` peak RAM) in an Executive ECharts HTML report.
+
+---
+
+### <picture><img src="https://api.iconify.design/lucide/bar-chart-3.svg?color=%237AA2F7" width="20" height="20" align="absmiddle" /></picture> &nbsp;Live Test Reports
+
+Click any report below to view the rendered interactive HTML dashboard directly in your browser.
+
+**SQL & Data QA**
+- [Serverless SQL & Unstructured Data QA Report (DuckDB · ECharts)](https://meheditestlab.github.io/SQL-Testing-Project/reports/serverless_sql_qa_audit_report.html)
+
+**API Testing**
+- [API Testing Report — Pytest](https://meheditestlab.github.io/API-Project/reports/pytest-report/api_test_report.html)
+- [API Testing Report — Playwright](https://meheditestlab.github.io/API-Project/reports/playwright-graphical-report/api_test_report.html)
+
+**UI Automation & Accessibility**
+- [UI Automation Report — Playwright](https://meheditestlab.github.io/UI-Automation-Project/reports/playwright-report/ui_test_report.html)
+- [UI Automation Report — Selenium](https://meheditestlab.github.io/UI-Automation-Project/reports/selenium-report/ui_test_report.html)
+- [UI Automation Report — Robot Framework](https://meheditestlab.github.io/UI-Automation-Project/reports/robot-report/ui_test_report.html)
+
+**Performance & Load Testing**
+- [Performance Benchmark Report — Grafana k6 vs Apache JMeter](https://meheditestlab.github.io/Performance-Testing-Project/reports/performance_benchmark_report.html)
+- [Stress & Soak Performance Report — Grafana k6 (Local Target)](https://meheditestlab.github.io/Performance-Testing-Project/reports/local_stress_soak_report.html)
