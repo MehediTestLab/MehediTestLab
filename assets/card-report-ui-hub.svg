@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="398" height="148" viewBox="0 0 398 148" role="img" aria-label="UI &amp; A11y QA Hub — 3 Suites — Master Hub (S01–S03 · 9 unique TCs): 3-framework POM parity (Playwright, Selenium, Robot) + Section 508 / WCAG 2.1 AA audits.">
+<svg xmlns="http://www.w3.org/2000/svg" width="398" height="148" viewBox="0 0 398 148" role="img" aria-label="UI &amp; A11y QA Hub — 4 Suites — Master Hub (S01–S04 · 11 unique TCs): 3-framework POM parity across E2E, forms, Web Tables CRUD &amp; Section 508 / WCAG 2.1 AA.">
   <rect x="2.5" y="3.5" width="393" height="141" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
 
   <!-- Title -->
-  <text x="18" y="32" fill="#4493F8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600">UI &amp; A11y QA Hub — 3 Suites</text>
+  <text x="18" y="32" fill="#4493F8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600">UI &amp; A11y QA Hub — 4 Suites</text>
 
   <!-- Pill Badge -->
   <rect x="301" y="17" width="79" height="20" rx="10" fill="#238636" fill-opacity="0.14" stroke="#238636" stroke-width="1"/>
   <text x="340.5" y="30.7" text-anchor="middle" fill="#3FB950" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Live HTML</text>
 
   <!-- Description -->
-  <text x="18" y="59.0" fill="#8D96A0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">Master Hub (S01–S03 · 9 unique TCs): 3-framework</text>
-  <text x="18" y="77.5" fill="#8D96A0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">POM parity (Playwright, Selenium, Robot) +</text>
-  <text x="18" y="96.0" fill="#8D96A0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">Section 508 / WCAG 2.1 AA audits.</text>
+  <text x="18" y="59.0" fill="#8D96A0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">Master Hub (S01–S04 · 11 unique TCs): 3-framework</text>
+  <text x="18" y="77.5" fill="#8D96A0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">POM parity across E2E, forms, Web Tables CRUD &amp;</text>
+  <text x="18" y="96.0" fill="#8D96A0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">Section 508 / WCAG 2.1 AA.</text>
 
   <!-- Bottom Language / Stack Dot -->
   <circle cx="23.5" cy="123.5" r="5.5" fill="#2EAD33"/>
-  <text x="35" y="127" fill="#8D96A0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Playwright · Selenium · Robot · 508</text>
+  <text x="35" y="127" fill="#8D96A0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Playwright · Selenium · Robot · 11 TCs</text>
 </svg>

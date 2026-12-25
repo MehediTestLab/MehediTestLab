@@ -31,7 +31,7 @@
 <p align="left">
   <a href="https://github.com/MehediTestLab/SQL-Testing-Project"><img src="./assets/card-project-sql.svg?v=2" width="398" alt="SQL-Testing-Project" /></a>
   <a href="https://github.com/MehediTestLab/API-Project"><img src="./assets/card-project-api.svg?v=3" width="398" alt="API-Project" /></a>
-  <a href="https://github.com/MehediTestLab/UI-Automation-Project"><img src="./assets/card-project-ui.svg?v=2" width="398" alt="UI-Automation-Project" /></a>
+  <a href="https://github.com/MehediTestLab/UI-Automation-Project"><img src="./assets/card-project-ui.svg?v=3" width="398" alt="UI-Automation-Project" /></a>
   <a href="https://github.com/MehediTestLab/Performance-Testing-Project"><img src="./assets/card-project-perf.svg?v=3" width="398" alt="Performance-Testing-Project" /></a>
 </p>
 
@@ -42,6 +42,6 @@
 <p align="left">
   <a href="https://meheditestlab.github.io/SQL-Testing-Project/reports/index.html"><img src="./assets/card-report-sql-hub.svg?v=1" width="398" alt="SQL and Data QA Hub - 3 Suites (11 Unique TCs)" /></a>
   <a href="https://meheditestlab.github.io/API-Project/reports/index.html"><img src="./assets/card-report-api-hub.svg?v=2" width="398" alt="API Testing Hub - 3 Suites (20 Unique TCs)" /></a>
-  <a href="https://meheditestlab.github.io/UI-Automation-Project/reports/index.html"><img src="./assets/card-report-ui-hub.svg?v=1" width="398" alt="UI and Accessibility QA Hub - 3 Suites (9 Unique TCs)" /></a>
+  <a href="https://meheditestlab.github.io/UI-Automation-Project/reports/index.html"><img src="./assets/card-report-ui-hub.svg?v=2" width="398" alt="UI and Accessibility QA Hub - 4 Suites (11 Unique TCs)" /></a>
   <a href="https://meheditestlab.github.io/Performance-Testing-Project/reports/index.html"><img src="./assets/card-report-perf-hub.svg?v=1" width="398" alt="Performance QA Hub - 4 Suites (15 Unique TCs)" /></a>
 </p>
